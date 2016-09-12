@@ -1,0 +1,3 @@
+- <http://devbattle.ru/blogi/uroki/setevaja-igra-v-game-maker-bez-dll.html>
+- <http://make-games.ru/publ/konstruktory_igr_sistemy_razrabotki_igr/game_maker/sozdanie_mnogopolzovatelskoj_igry_na_game_maker/27-1-0-147>
+- <http://gmakers.ru/index.php?topic=6487.0>
